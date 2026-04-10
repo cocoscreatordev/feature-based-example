@@ -1,0 +1,4 @@
+export const SERVICE_KEYS = {
+    GAME_OBJECT_FACTORY: Symbol("GAME_OBJECT_FACTORY"),
+    MERGED_LOGIC: Symbol("MERGED_LOGIC"),
+};
