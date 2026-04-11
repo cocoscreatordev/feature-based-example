@@ -13,7 +13,7 @@ export abstract class SingletonComponent<T extends Component> extends Component 
             if (existing) {
                 SingletonComponent._instances.set(className, existing);
             } else {
-                console.warn(`SingletonComponent: экземпляр ${ className } не найден.`);
+                console.warn(`[SingletonComponent]`, `Экземпляр ${ className } не найден.`);
                 return null as any;
             }
         }

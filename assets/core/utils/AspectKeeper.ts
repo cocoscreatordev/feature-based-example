@@ -1,4 +1,5 @@
 import { _decorator, Camera, Component, screen, view } from 'cc';
+import logger from "db://assets/core/utils/console";
 
 const { ccclass } = _decorator;
 
@@ -19,13 +20,16 @@ export class AspectKeeper extends Component {
         const designSize = view.getDesignResolutionSize();
         const designWidth = designSize.width;
         const designHeight = designSize.height;
-        console.info(`Design Resolution Size ${ designWidth }, ${ designHeight }`);
+        logger.debug(
+            '[AspectKeeper]',
+            'Design Resolution Size,', { width: designWidth, height: designHeight });
 
         // Получаем текущий размер окна
         const windowSize = screen.windowSize;
         const windowWidth = windowSize.width;
         const windowHeight = windowSize.height;
-        console.info(`Window Size ${ windowWidth }, ${ windowHeight }`);
+        logger.debug('[AspectKeeper]',
+            'Window Size', { width: windowWidth, height: windowHeight });
 
         // Вычисляем, какую область мира должна показывать камера
         const aspect = windowWidth / windowHeight;

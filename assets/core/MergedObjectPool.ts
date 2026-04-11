@@ -1,3 +1,4 @@
+/*
 import { CircleCollider2D, instantiate, Node, Prefab, RigidBody2D, Vec3 } from 'cc';
 import { MergedObject } from "db://assets/modules/merged/view/MergedObject";
 
@@ -67,12 +68,12 @@ export class MergedObjectPool {
         node.active = true;
         node.setPosition(newPosition);
 
-        const rigidBody = node.getComponent('cc.RigidBody2D');
+        const rigidBody = node.getComponent(RigidBody2D);
         if (rigidBody) {
             rigidBody.enabled = true;
         }
 
-        const collider = node.getComponent('cc.CircleCollider2D');
+        const collider = node.getComponent(CircleCollider2D);
         if (collider) {
             collider.enabled = true;
         }
@@ -84,4 +85,4 @@ export class MergedObjectPool {
         node.parent = this._container;
         return node;
     }
-}
+}*/

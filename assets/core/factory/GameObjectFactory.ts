@@ -1,3 +1,4 @@
+/*
 import { director, instantiate, Node, Prefab, Vec3 } from 'cc';
 import { IGameObjectFactory } from './IGameObjectFactory';
 
@@ -28,4 +29,4 @@ export class GameObjectFactory implements IGameObjectFactory {
     getSceneRoot(): Node {
         return this._sceneRoot;
     }
-}
+}*/
